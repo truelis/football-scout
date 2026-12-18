@@ -15,3 +15,4 @@ transform/.user.yml
 # a 0-byte file and happily commits it. 15 were already tracked.
 Icon?
 .DS_Store
+.DS_Store
